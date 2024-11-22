@@ -16,9 +16,8 @@ sudo apt-get install ffmpeg
 yum install ffmpeg
 # MacOS
 brew install ffmpeg
-
+```
 
 ## 动手能力强的，也可自己编译单文件版
 ### 单文件MP4Box编译:
 https://github.com/[mzky/mp4box-build](https://github.com/mzky/mp4box-build)
-```
