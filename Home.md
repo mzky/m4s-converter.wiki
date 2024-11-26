@@ -1,5 +1,6 @@
 ### windows和linux的x86_64版默认集成MP4Box，其它环境需手动安装
-#### 安装GPAC的MP4Box：https://gpac.io/downloads/gpac-nightly-builds
+#### 下载GPAC安装包：https://gpac.io/downloads/gpac-nightly-builds
+#### apt安装：
 ```
 # UOS/Kylin/Ubuntu/Debian等桌面版系统
 sudo apt-get install gpac
