@@ -4,6 +4,7 @@
 ```
 # UOS/Kylin/Ubuntu/Debian等桌面版系统
 sudo apt-get install gpac
+
 # OpenEuler/CentOS8/MacOS等
 暂无
 ```
@@ -13,8 +14,10 @@ sudo apt-get install gpac
 ```
 # UOS/Kylin/Ubuntu/Debian等桌面版系统
 sudo apt-get install ffmpeg
+
 # OpenEuler/CentOS8等
 yum install ffmpeg
+
 # MacOS
 brew install ffmpeg
 ```
