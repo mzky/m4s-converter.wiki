@@ -5,7 +5,10 @@
 # UOS/Kylin/Ubuntu/Debian等桌面版系统
 sudo apt-get install gpac
 
-# OpenEuler/CentOS8/MacOS等
+# MacOS
+brew install gpac
+
+# OpenEuler/CentOS8等
 暂无
 ```
 
